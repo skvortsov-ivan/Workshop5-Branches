@@ -5,6 +5,13 @@ namespace Workshop5
     {
         static void Main(string[] args)
         {
+            Console.WriteLine("Hello world!");
+
+            Console.WriteLine("Användarnamn: ");
+            string userName = Console.ReadLine();
+
+            Console.WriteLine("Lösenord: ");
+            string password = Console.ReadLine();
 
 
         }
